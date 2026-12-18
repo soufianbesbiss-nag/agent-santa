@@ -14,6 +14,11 @@ A team workshop for learning the GitHub Copilot app. Your team builds a small we
 
 In Windows PowerShell, install dependencies with `npm.cmd install`, then start the app with `npm.cmd run dev`. Vite prints a local URL to open in your browser. In other shells, use `npm` instead of `npm.cmd`.
 
+The app loads the Google Santa Tracker 2019 snapshot, or uses a fictional
+offline route if loading fails or takes more than five seconds. Add
+`?route=offline` to the local app URL to use the offline route without
+requesting Google.
+
 The local world map uses simplified OpenStreetMap coastline data, © OpenStreetMap
 contributors, available under the [ODbL](https://opendatacommons.org/licenses/odbl/1-0/).
 The source is the [simplified land polygons](https://osmdata.openstreetmap.de/data/land-polygons.html)
