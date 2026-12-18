@@ -18,6 +18,8 @@ The app loads the Google Santa Tracker 2019 snapshot, or uses a fictional
 offline route if loading fails or takes more than five seconds. Add
 `?route=offline` to the local app URL to use the offline route without
 requesting Google.
+The map connects the selected stops and the list shows their arrival times in
+UTC.
 
 The local world map uses simplified OpenStreetMap coastline data, © OpenStreetMap
 contributors, available under the [ODbL](https://opendatacommons.org/licenses/odbl/1-0/).
