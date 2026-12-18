@@ -52,3 +52,13 @@ h1 {
   color: #d9e2ec;
   font-size: clamp(1rem, 2.5vw, 1.25rem);
 }
+
+.world-map.leaflet-container {
+  width: min(100%, 70rem);
+  height: clamp(320px, 55vw, 600px);
+  margin-top: 2rem;
+  background: #81b3c9;
+  border: 1px solid #9fb3c8;
+  border-radius: 0.5rem;
+  text-align: left;
+}
