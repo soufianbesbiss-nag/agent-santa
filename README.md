@@ -14,6 +14,15 @@ A team workshop for learning the GitHub Copilot app. Your team builds a small we
 
 In Windows PowerShell, install dependencies with `npm.cmd install`, then start the app with `npm.cmd run dev`. Vite prints a local URL to open in your browser. In other shells, use `npm` instead of `npm.cmd`.
 
+The local world map uses simplified OpenStreetMap coastline data, © OpenStreetMap
+contributors, available under the [ODbL](https://opendatacommons.org/licenses/odbl/1-0/).
+The source is the [simplified land polygons](https://osmdata.openstreetmap.de/data/land-polygons.html)
+dataset dated 2026-12-15. It was filtered to polygons over 1,000 km² in Web
+Mercator, simplified at 20 km, converted to WGS84 and rounded to 0.001 degrees
+using mapshaper. Its source archive SHA-256 is
+`06af796eb552027a955756057273690ac877363b69bc2072177686c0940ea425`.
+The map uses no remote tiles.
+
 Agents may commit and open pull requests; a team member does the final review and merge.
 
 ## What's here

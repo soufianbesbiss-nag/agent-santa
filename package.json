@@ -9,11 +9,13 @@
     "build": "vite build"
   },
   "dependencies": {
+    "leaflet": "^1.9.4",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.4.1",
+    "mapshaper": "^0.8.23",
     "vite": "^6.3.5",
     "vitest": "^3.2.4"
   }
