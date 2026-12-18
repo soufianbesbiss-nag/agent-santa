@@ -53,6 +53,10 @@ h1 {
   font-size: clamp(1rem, 2.5vw, 1.25rem);
 }
 
+.welcome-message a {
+  color: #b7e5ff;
+}
+
 .world-map.leaflet-container {
   width: min(100%, 70rem);
   height: clamp(320px, 55vw, 600px);
