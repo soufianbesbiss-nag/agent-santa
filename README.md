@@ -10,6 +10,10 @@ A team workshop for learning the GitHub Copilot app. Your team builds a small we
 4. Start with the sample card [000](requirements/000-where-is-santa.md). It creates the app with the **Where's Santa?** title and is the template for every other card. The presenter hands out the next cards.
 5. Record accepted features and shared decisions in [`FEATURES.md`](FEATURES.md).
 
+## Run the app locally
+
+In Windows PowerShell, install dependencies with `npm.cmd install`, then start the app with `npm.cmd run dev`. Vite prints a local URL to open in your browser. In other shells, use `npm` instead of `npm.cmd`.
+
 Agents may commit and open pull requests; a team member does the final review and merge.
 
 ## What's here
